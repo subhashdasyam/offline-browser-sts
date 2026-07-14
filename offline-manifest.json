@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "model": {
+    "id": "onnx-community/Voxtral-Mini-4B-Realtime-2602-ONNX",
+    "revision": "db34633130c460bd650644fc18dc90710d9f3e38",
+    "dtype": "q4f16",
+    "sampleRate": 16000,
+    "totalBytes": 2850517646
+  },
+  "assets": [
+    {
+      "path": "models/onnx-community/Voxtral-Mini-4B-Realtime-2602-ONNX/config.json",
+      "size": 2022,
+      "sha256": "14c5af7a81dff48758b4eea6c91153a5ecbd7d8ebb52bda9e6f1944dcba73357"
+    },
+    {
+      "path": "models/onnx-community/Voxtral-Mini-4B-Realtime-2602-ONNX/generation_config.json",
+      "size": 221,
+      "sha256": "56e057ccc68f076734cdf4d89f4a02a41aa937956e27a0d644f7881722d23c00"
+    },
+    {
+      "path": "models/onnx-community/Voxtral-Mini-4B-Realtime-2602-ONNX/preprocessor_config.json",
+      "size": 335,
+      "sha256": "4e59830600a4066bcd9f5c2262c8c844ff22dfaec687241ba965c9f2845d0e39"
+    },
+    {
+      "path": "models/onnx-community/Voxtral-Mini-4B-Realtime-2602-ONNX/processor_config.json",
+      "size": 384,
+      "sha256": "5fbc4247e0b3b72c1b501b872c4fd6432b1f0fcc1939dcdf1fa5142c6d2ce070"
+    },
+    {
+      "path": "models/onnx-community/Voxtral-Mini-4B-Realtime-2602-ONNX/tekken.json",
+      "size": 14910348,
+      "sha256": "8434af1d39eba99f0ef46cf1450bf1a63fa941a26933a1ef5dbbf4adf0d00e44"
+    },
+    {
+      "path": "models/onnx-community/Voxtral-Mini-4B-Realtime-2602-ONNX/onnx/audio_encoder_q4f16.onnx",
+      "size": 418817,
+      "sha256": "582b9a254cb700042ecb28b812c2e13fd3b54404e041fbc2eacbcaf4c5912158"
+    },
+    {
+      "path": "models/onnx-community/Voxtral-Mini-4B-Realtime-2602-ONNX/onnx/audio_encoder_q4f16.onnx_data",
+      "size": 585768448,
+      "sha256": "fe28204ca211d172e1d2d9bfdf66a47cd3ba4317f18a7c7f801476127d432add"
+    },
+    {
+      "path": "models/onnx-community/Voxtral-Mini-4B-Realtime-2602-ONNX/onnx/decoder_model_merged_q4f16.onnx",
+      "size": 292167,
+      "sha256": "77d34bc026677958eccd0dca8460b49578aba622e364ccc0cc7e0466106b0948"
+    },
+    {
+      "path": "models/onnx-community/Voxtral-Mini-4B-Realtime-2602-ONNX/onnx/decoder_model_merged_q4f16.onnx_data",
+      "size": 2016339968,
+      "sha256": "c0d63484e5a8a7d41025deb5731aee3fe9ae6ae542593b6ebb2165836e6f7ad4"
+    },
+    {
+      "path": "models/onnx-community/Voxtral-Mini-4B-Realtime-2602-ONNX/onnx/embed_tokens_q4f16.onnx",
+      "size": 1064,
+      "sha256": "12dd7d881b76af23815fae2ee59e43115f5afec49dd64f34c73ef6d250a781fa"
+    },
+    {
+      "path": "models/onnx-community/Voxtral-Mini-4B-Realtime-2602-ONNX/onnx/embed_tokens_q4f16.onnx_data",
+      "size": 232783872,
+      "sha256": "79549f117e612f4d7a0b0a69ca6a98c704213807f3da9e5b2b718dd935203d10"
+    }
+  ],
+  "runtimeAssets": [
+    {
+      "sourcePath": "public/capture-worklet.js",
+      "servedPath": "capture-worklet.js",
+      "size": 282,
+      "sha256": "f5458ca14847d4b86552d974b7508d66b199988f23aad7268d21a0c97c9b2416"
+    },
+    {
+      "sourcePath": "public/wasm/ort-wasm-simd-threaded.asyncify.mjs",
+      "servedPath": "wasm/ort-wasm-simd-threaded.asyncify.mjs",
+      "size": 47387,
+      "sha256": "b793e8c88697f016ca71c98e773a832db8c6cff8f21a1d84a5dd9791fcfad0f0"
+    },
+    {
+      "sourcePath": "public/wasm/ort-wasm-simd-threaded.asyncify.wasm",
+      "servedPath": "wasm/ort-wasm-simd-threaded.asyncify.wasm",
+      "size": 22498509,
+      "sha256": "de8f373400e38d4c253f5c6535be22825b733f5238f50bd331427b6ecb872afd"
+    }
+  ]
+}
