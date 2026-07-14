@@ -1,12 +1,33 @@
 # Voxtral Local :)
 
-Air-gapped realtime speech transcription for Windows, Linux, and macOS using
-Node.js and a local Chromium browser. The React UI, ONNX Runtime, Tekken
-tokenizer, and q4f16 Voxtral weights are stored locally. Starting the app does
-not contact Hugging Face, a CDN, or any other remote service. Everything stays
-on your machine. :)
+![Voxtral Local ready for speech](screenshots/main.png)
 
-## Run
+> **Speak freely. Keep every word local. :)**
+
+Voxtral Local is a private, realtime speech transcription app for Windows,
+Linux, and macOS. Node.js serves the interface to your local Chromium browser,
+while WebGPU runs the q4f16 Voxtral model directly on your machine.
+
+- **Air-gapped by design.** No cloud APIs, CDNs, analytics, or runtime downloads.
+- **Realtime with WebGPU.** Stream microphone audio into a fast local model.
+- **Automatic history.** Every recording is saved as a local text file.
+- **One portable bundle.** Use the same release on Windows, Linux, and macOS.
+
+The React UI, ONNX Runtime, Tekken tokenizer, and model weights are all stored
+locally. Starting the app does not contact Hugging Face or any other remote
+service. Everything stays on your machine. ;)
+
+## Saved Transcript Library
+
+![Voxtral Local showing a saved multilingual transcript](screenshots/main2.png)
+
+Starting a recording creates a new timestamped `.txt` file under
+`transcripts/`. Streaming text is saved automatically, and stopping waits for
+the final write. The transcript sidebar can reopen or delete saved files. The
+portable release keeps its history inside `Voxtral Local-node-portable/`, so
+your transcript library survives restarts and rebuilds. :)
+
+## Quick Start
 
 Start the verified link-only server:
 
@@ -25,14 +46,6 @@ Open `http://127.0.0.1:4173` in a Chromium-based browser. The server verifies
 every model and WASM asset against `offline-manifest.json` before listening. It
 binds only to loopback and exits if an asset is missing, truncated, or
 corrupted.
-
-## Automatic Transcript Files
-
-Starting a recording creates a new timestamped `.txt` file under
-`transcripts/`. Streaming text is saved automatically, and stopping waits for
-the final write. The transcript sidebar lists these files and can reopen or
-delete them. The portable release creates its `transcripts/` directory inside
-`Voxtral Local-node-portable/`. Your transcript history survives restarts. :)
 
 ## Portable Node Release
 
